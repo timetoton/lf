@@ -68,6 +68,7 @@ int rfile(int fd)
         }
     }
 
+    close(fd);
     return 0;
 }
 
@@ -75,7 +76,7 @@ int rfile(int fd)
 int 
 main(int argc, char * argv[])
 {
-    for (int idx = 0; idx < argc; idx++)
+    for (int idx = 1; idx < argc; idx++)
     {
         const char * path = (argc > 1) ? argv[idx] : ".";
 
